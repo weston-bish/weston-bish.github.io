@@ -1,0 +1,109 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #2c2e34;
+    color: #e2e2e3;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 100px 30px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Headings */
+h1 {
+    color: #b39df3;
+    font-size: 42px;
+    font-weight: 650;
+    letter-spacing: -1.8px;
+    line-height: 1.15;
+    margin-bottom: 24px;
+}
+
+h2 {
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin-top: 65px;
+    margin-bottom: 22px;
+    padding-bottom: 14px;
+}
+
+h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 27px;
+    margin-bottom: 7px;
+}
+
+/* Paragraphs */
+p {
+    color: #e2e2e3;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* Links */
+a {
+    color: #f39660;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #f39660;
+}
+
+/* Project links */
+h3 a {
+    color: #f39660;
+}
+
+h3 a:hover {
+    color: #76cce0;
+}
+
+/* Contact */
+#contact {
+    margin-bottom: 20px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    body {
+        padding: 65px 22px;
+    }
+
+    h1 {
+        font-size: 34px;
+        letter-spacing: -1.3px;
+    }
+
+    h2 {
+        font-size: 21px;
+        margin-top: 50px;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
